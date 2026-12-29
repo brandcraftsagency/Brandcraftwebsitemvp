@@ -23,6 +23,49 @@ body {
     background: var(--paper)
 }
 
+.jobs-page {
+    min-height: 100vh;
+    background: var(--red)
+}
+
+.jobs-page .site-header {
+    background: var(--red);
+    border-bottom-color: #ffffff33
+}
+
+.jobs-page .brand-logo {
+    background: white;
+    border-radius: 8px
+}
+
+.jobs-placeholder {
+    min-height: calc(100vh - 150px);
+    padding: clamp(80px, 13vw, 170px) clamp(24px, 9vw, 140px);
+    background: var(--charcoal);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center
+}
+
+.jobs-placeholder h1 {
+    font-size: clamp(48px, 8vw, 110px);
+    margin-bottom: 28px
+}
+
+.jobs-placeholder h1 em {
+    color: var(--yellow);
+    font-style: normal
+}
+
+.jobs-placeholder>p:not(.eyebrow) {
+    max-width: 540px;
+    color: #e0e0e0;
+    line-height: 1.7;
+    margin: 0 0 34px
+}
+
 a {
     color: inherit;
     text-decoration: none
@@ -169,7 +212,7 @@ button {
 .eyebrow {
     text-transform: uppercase;
     letter-spacing: .16em;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 700;
     color: var(--yellow);
     margin: 0 0 18px
@@ -291,6 +334,197 @@ h1 em {
     background: white
 }
 
+.about {
+    display: grid;
+    grid-template-columns: 1fr .8fr;
+    gap: 12%;
+    align-items: center;
+    background: var(--yellow)
+}
+
+.about-copy>p:not(.eyebrow) {
+    max-width: 520px;
+    line-height: 1.7;
+    color: var(--charcoal);
+    margin: 30px 0
+}
+
+.about h2 {
+    font-size: clamp(36px, 4.4vw, 61px);
+    line-height: 1.02;
+    letter-spacing: -.05em;
+    color: var(--charcoal)
+}
+
+.about-panel {
+    min-height: 330px;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--red);
+    color: white;
+    border-radius: 28px;
+    transform: rotate(2deg)
+}
+
+.about-mark {
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    border: 2px solid var(--yellow);
+    border-radius: 18px 30px 30px 30px;
+    color: var(--yellow);
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: bold
+}
+
+.about-panel p {
+    max-width: 260px;
+    font-family: 'Space Grotesk';
+    font-size: clamp(25px, 3vw, 38px);
+    line-height: 1.05;
+    letter-spacing: -.04em
+}
+
+.about-line {
+    color: var(--yellow);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .12em
+}
+
+.about-hero {
+    padding: clamp(90px, 13vw, 175px) clamp(24px, 8vw, 120px);
+    background: var(--charcoal);
+    color: white
+}
+
+.about-hero h1 {
+    max-width: 1000px
+}
+
+.about-hero h1 em {
+    color: var(--yellow);
+    font-style: normal
+}
+
+.about-hero>p:last-child {
+    max-width: 620px;
+    margin: 30px 0 0;
+    color: #e0e0e0;
+    line-height: 1.7
+}
+
+.about-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12%;
+    background: var(--yellow)
+}
+
+.about-story h2,
+.founder h2 {
+    font-size: clamp(36px, 4.4vw, 61px);
+    line-height: 1.02;
+    letter-spacing: -.05em;
+    color: var(--charcoal)
+}
+
+.about-story-copy p,
+.founder-copy>p:not(.eyebrow):not(.founder-role) {
+    color: var(--charcoal);
+    line-height: 1.75;
+    margin: 0 0 20px
+}
+
+.about-principles {
+    background: white
+}
+
+.about-principles h2 {
+    color: var(--charcoal);
+    font-size: clamp(36px, 4.4vw, 61px);
+    line-height: 1.02;
+    letter-spacing: -.05em
+}
+
+.principle-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 55px
+}
+
+.principle-grid article {
+    padding: 28px;
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--bright)
+}
+
+.principle-grid article>span {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 700
+}
+
+.principle-grid h3 {
+    margin: 26px 0 10px;
+    font-size: 23px
+}
+
+.principle-grid p {
+    color: #666;
+    line-height: 1.65;
+    margin-bottom: 0
+}
+
+.founder {
+    display: grid;
+    grid-template-columns: .9fr 1fr;
+    align-items: center;
+    gap: 12%;
+    background: var(--paper)
+}
+
+.founder-photo {
+    min-height: 420px;
+    overflow: hidden;
+    background: var(--red);
+    border-radius: 28px
+}
+
+.founder-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+    object-fit: cover;
+    object-position: center 28%
+}
+
+.founder-role {
+    color: var(--red);
+    font-weight: 700;
+    margin: 14px 0 28px
+}
+
+.about-cta {
+    padding: clamp(75px, 9vw, 125px) 24px;
+    text-align: center;
+    background: var(--red);
+    color: white
+}
+
+.about-cta h2 {
+    margin: 0 auto 32px;
+    font-size: clamp(38px, 5vw, 68px);
+    line-height: 1.02;
+    letter-spacing: -.05em
+}
+
 .service-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -309,12 +543,7 @@ h1 em {
 
 .service-card:hover,
 .service-card.active {
-    background:
-}
-
-;
-
-color:white {
+    background: var(--charcoal);
     transform: translateY(-7px)
 }
 
@@ -526,6 +755,10 @@ color:white {
     margin: 0
 }
 
+.jobs-more {
+    margin-top: 36px
+}
+
 .contact {
     display: flex;
     justify-content: space-between;
@@ -727,15 +960,26 @@ color:white {
     }
 
     .work,
+    .about,
+    .about-story,
+    .founder,
     .contact {
         grid-template-columns: 1fr;
         display: grid;
         gap: 45px
     }
 
+    .principle-grid {
+        grid-template-columns: 1fr
+    }
+
     .work-image {
         justify-self: stretch;
         max-width: none
+    }
+
+    .about-panel {
+        transform: none
     }
 
     .careers {
