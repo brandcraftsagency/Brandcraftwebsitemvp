@@ -155,7 +155,18 @@ button {
     border: 0;
     background: transparent;
     cursor: pointer;
-    padding: 32px 0
+    padding: 32px 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    line-height: 1
+}
+
+.dropdown-trigger span {
+    display: inline-block;
+    font-size: 12px;
+    line-height: 1;
+    transform: translateY(1px);
 }
 
 .nav-dropdown {
@@ -301,7 +312,7 @@ h1 em {
     gap: 16px;
     margin-top: 70px;
     color: #aaa;
-    font-size: 11px;
+    font-size: 13px;
     text-transform: uppercase;
     letter-spacing: .08em
 }
@@ -381,6 +392,17 @@ h1 em {
     font-weight: bold
 }
 
+.about-logo {
+    display: block;
+    width: min(100%, 280px);
+    max-height: 180px;
+    object-fit: contain;
+    align-self: center;
+    background: white;
+    border-radius: 18px;
+    padding: 12px;
+}
+
 .about-panel p {
     max-width: 260px;
     font-family: 'Space Grotesk';
@@ -401,9 +423,13 @@ h1 em {
     background: var(--charcoal);
     color: white;
     display: grid;
-    grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr);
+    grid-template-columns: minmax(0, 1.2fr) minmax(220px, .65fr);
     align-items: center;
     gap: clamp(36px, 7vw, 100px)
+}
+
+.about-hero-copy {
+    min-width: 0
 }
 
 .about-hero h1 {
@@ -424,10 +450,11 @@ h1 em {
 }
 
 .about-hero-logo {
-    padding: clamp(18px, 3vw, 40px);
+    width: min(100%, 390px);
+    justify-self: end;
+    overflow: hidden;
     background: white;
-    border-radius: 28px;
-    overflow: hidden
+    border-radius: 20px
 }
 
 .about-hero-logo img {
@@ -539,6 +566,225 @@ h1 em {
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
     margin-top: 60px
+}
+
+.services-hero {
+    padding: clamp(90px, 13vw, 175px) clamp(24px, 8vw, 120px);
+    background: var(--charcoal);
+    color: white;
+}
+
+.services-hero h1 {
+    max-width: 850px;
+    font-size: clamp(44px, 6vw, 82px);
+}
+
+.services-hero h1 em {
+    color: var(--yellow);
+    font-style: normal;
+}
+
+.services-hero p:last-child {
+    max-width: 700px;
+    color: #e0e0e0;
+    line-height: 1.7;
+    font-size: 17px;
+    margin: 28px 0 0;
+}
+
+.services-detail {
+    background: white;
+}
+
+.services-detail h2 {
+    color: var(--charcoal);
+    font-size: clamp(36px, 4.4vw, 61px);
+    line-height: 1.02;
+    letter-spacing: -.05em;
+}
+
+.services-detail-intro {
+    max-width: 720px;
+    margin: 24px 0 0;
+    color: #666;
+    line-height: 1.7;
+}
+
+.coming-soon {
+    min-height: 62vh;
+    padding: clamp(90px, 13vw, 175px) clamp(24px, 8vw, 120px);
+    background: var(--yellow);
+    color: var(--charcoal);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.coming-soon h1 {
+    max-width: 850px;
+    font-size: clamp(48px, 7vw, 94px);
+}
+
+.coming-soon h1 em {
+    color: var(--red);
+    font-style: normal;
+}
+
+.coming-soon > p:not(.eyebrow) {
+    max-width: 620px;
+    margin: 28px 0 0;
+    color: #4d4d4d;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+.work-intro {
+    padding: clamp(90px, 12vw, 155px) clamp(24px, 8vw, 120px) 70px;
+    background: var(--charcoal);
+    color: white;
+}
+
+.work-intro h1 {
+    max-width: 860px;
+    font-size: clamp(46px, 6.5vw, 84px);
+}
+
+.work-intro h1 em {
+    color: var(--yellow);
+    font-style: normal;
+}
+
+.work-intro > p:last-child {
+    max-width: 650px;
+    margin: 25px 0 0;
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.work-showcase {
+    background: white;
+}
+
+.work-showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(28px, 5vw, 64px) 24px;
+    margin-top: 48px;
+}
+
+.work-sample {
+    min-width: 0;
+}
+
+.work-sample:nth-child(even) {
+    margin-top: 72px;
+}
+
+.work-placeholder {
+    min-height: 310px;
+    aspect-ratio: 1.35 / 1;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    background: #f0edeb;
+    color: var(--charcoal);
+    position: relative;
+}
+
+.work-sample:nth-child(4n + 2) .work-placeholder { background: #f8e6d3; }
+.work-sample:nth-child(4n + 3) .work-placeholder { background: #e7e8e3; }
+.work-sample:nth-child(4n) .work-placeholder { background: #f7e7e7; }
+
+.work-placeholder::after {
+    content: "";
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    right: -75px;
+    bottom: -100px;
+    opacity: .15;
+}
+
+.work-placeholder span,
+.work-placeholder strong {
+    position: relative;
+    z-index: 1;
+}
+
+.work-placeholder span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+.work-placeholder strong {
+    max-width: 320px;
+    font-family: 'Space Grotesk';
+    font-size: clamp(27px, 4vw, 46px);
+    line-height: 1.05;
+    letter-spacing: -.04em;
+}
+
+.work-sample h2 {
+    margin: 18px 0 7px;
+    font-size: 22px;
+}
+
+.work-sample > p {
+    margin: 0;
+    color: #777;
+    font-size: 13px;
+}
+
+.service-list {
+    margin-top: 54px;
+    border-top: 1px solid var(--line);
+}
+
+.service-row {
+    display: grid;
+    grid-template-columns: minmax(220px, .85fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(24px, 7vw, 110px);
+    padding: 28px 12px 28px 0;
+    border-bottom: 1px solid var(--line);
+    transition: padding .25s ease, background-color .25s ease;
+}
+
+.service-row:hover {
+    padding-left: 14px;
+    background: #fff8f5;
+}
+
+.service-row h3 {
+    color: var(--charcoal);
+    font-size: clamp(20px, 2.2vw, 27px);
+    line-height: 1.2;
+    letter-spacing: -.03em;
+}
+
+.service-row p {
+    max-width: 660px;
+    margin: 0;
+    color: #666;
+    line-height: 1.7;
+}
+
+.service-row.scroll-reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity .55s ease, transform .55s ease, padding .25s ease, background-color .25s ease;
+}
+
+.service-row.scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 .service-card {
@@ -985,8 +1231,30 @@ h1 em {
         grid-template-columns: 1fr
     }
 
+    .service-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 22px 0;
+    }
+
+    .service-row:hover {
+        padding-left: 8px;
+    }
+
+    .work-showcase-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .work-sample:nth-child(even) {
+        margin-top: 0;
+    }
+
+    .work-placeholder {
+        min-height: 250px;
+    }
+
     .about-hero-logo {
-        max-width: 480px
+        width: min(100%, 390px)
     }
 
     .work-image {

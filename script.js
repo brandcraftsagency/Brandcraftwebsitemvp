@@ -3,7 +3,7 @@ const dropdownMenu = document.querySelector('.dropdown-menu');
 const menuToggle = document.querySelector('.menu-toggle');
 const siteNav = document.querySelector('.site-nav');
 const scrollTopButton = document.querySelector('.scroll-top');
-const revealTargets = document.querySelectorAll('main > section');
+const revealTargets = document.querySelectorAll('main > section, .service-row');
 
 dropdownTrigger.addEventListener('click', () => {
   const open = dropdownMenu.classList.toggle('open');
