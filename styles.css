@@ -162,13 +162,6 @@ button {
     line-height: 1
 }
 
-.dropdown-trigger span {
-    display: inline-block;
-    font-size: 12px;
-    line-height: 1;
-    transform: translateY(1px);
-}
-
 .nav-dropdown {
     position: relative
 }
@@ -1030,6 +1023,7 @@ h1 em {
 
 .contact-side {
     min-width: 300px;
+    margin-right: 12px;
     display: grid;
     justify-items: start;
     align-content: center;
@@ -1064,6 +1058,7 @@ h1 em {
 
 .contact-side>div:not(.mini-logo) {
     width: 100%;
+    padding-left: 88px;
     text-align: left
 }
 
