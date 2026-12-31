@@ -572,6 +572,10 @@ h1 em {
     font-size: clamp(44px, 6vw, 82px);
 }
 
+.services-hero-kicker {
+    color: white;
+}
+
 .services-hero h1 em {
     color: var(--yellow);
     font-style: normal;
@@ -1147,6 +1151,16 @@ h1 em {
 }
 
 @media(max-width:800px) {
+    .services-hero {
+        text-align: center;
+    }
+
+    .services-hero h1,
+    .services-hero p:last-child {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
     .site-header {
         height: 70px
     }
